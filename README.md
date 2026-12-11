@@ -7,3 +7,7 @@ Organize trilhas por área e nível, com objetivos, referências e projetos prá
 ## Status
 
 Em fundação. Funcionalidades ainda não implementadas.
+
+## Licença
+
+Trilhas e textos: [CC BY 4.0](LICENSE). Código em `scripts/` e `.github/`: [MIT](LICENSE-CODE).
