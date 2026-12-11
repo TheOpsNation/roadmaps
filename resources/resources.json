@@ -1,0 +1,181 @@
+{
+ "schema_version": 0,
+ "resources": [
+  {
+   "id": "pro-git",
+   "title": "Pro Git",
+   "url": "https://git-scm.com/book/pt-br/v2",
+   "area": "git",
+   "level": "iniciante",
+   "type": "livro",
+   "language": "pt-BR",
+   "cost": "gratis",
+   "verified_at": "2026-12-10"
+  },
+  {
+   "id": "bash-manual",
+   "title": "GNU Bash Reference Manual",
+   "url": "https://www.gnu.org/software/bash/manual/bash.html",
+   "area": "linux",
+   "level": "intermediario",
+   "type": "doc",
+   "language": "en",
+   "cost": "gratis",
+   "verified_at": "2026-12-10"
+  },
+  {
+   "id": "mdn-http",
+   "title": "MDN: HTTP",
+   "url": "https://developer.mozilla.org/pt-BR/docs/Web/HTTP",
+   "area": "redes",
+   "level": "iniciante",
+   "type": "doc",
+   "language": "pt-BR",
+   "cost": "gratis",
+   "verified_at": "2026-12-10"
+  },
+  {
+   "id": "python-tutorial",
+   "title": "Tutorial do Python",
+   "url": "https://docs.python.org/pt-br/3/tutorial/",
+   "area": "programacao",
+   "level": "iniciante",
+   "type": "doc",
+   "language": "pt-BR",
+   "cost": "gratis",
+   "verified_at": "2026-12-10"
+  },
+  {
+   "id": "docker-get-started",
+   "title": "Docker: Learn",
+   "url": "https://docs.docker.com/learn/",
+   "area": "containers",
+   "level": "iniciante",
+   "type": "doc",
+   "language": "en",
+   "cost": "gratis",
+   "verified_at": "2026-12-10"
+  },
+  {
+   "id": "kubernetes-basics",
+   "title": "Kubernetes: tutoriais básicos",
+   "url": "https://kubernetes.io/pt-br/docs/tutorials/kubernetes-basics/",
+   "area": "containers",
+   "level": "iniciante",
+   "type": "doc",
+   "language": "pt-BR",
+   "cost": "gratis",
+   "verified_at": "2026-12-10"
+  },
+  {
+   "id": "terraform-tutorials",
+   "title": "Terraform: tutoriais",
+   "url": "https://developer.hashicorp.com/terraform/tutorials",
+   "area": "iac",
+   "level": "iniciante",
+   "type": "doc",
+   "language": "en",
+   "cost": "gratis",
+   "verified_at": "2026-12-10"
+  },
+  {
+   "id": "opentofu-docs",
+   "title": "OpenTofu: documentação",
+   "url": "https://opentofu.org/docs/",
+   "area": "iac",
+   "level": "intermediario",
+   "type": "doc",
+   "language": "en",
+   "cost": "gratis",
+   "verified_at": "2026-12-10"
+  },
+  {
+   "id": "github-actions-docs",
+   "title": "GitHub Actions: documentação",
+   "url": "https://docs.github.com/pt/actions",
+   "area": "ci-cd",
+   "level": "iniciante",
+   "type": "doc",
+   "language": "pt-BR",
+   "cost": "gratis",
+   "verified_at": "2026-12-10"
+  },
+  {
+   "id": "opengitops",
+   "title": "OpenGitOps: princípios",
+   "url": "https://opengitops.dev/",
+   "area": "gitops",
+   "level": "intermediario",
+   "type": "especificacao",
+   "language": "en",
+   "cost": "gratis",
+   "verified_at": "2026-12-10"
+  },
+  {
+   "id": "argocd-docs",
+   "title": "Argo CD: documentação",
+   "url": "https://argo-cd.readthedocs.io/en/stable/",
+   "area": "gitops",
+   "level": "intermediario",
+   "type": "doc",
+   "language": "en",
+   "cost": "gratis",
+   "verified_at": "2026-12-10"
+  },
+  {
+   "id": "otel-docs",
+   "title": "OpenTelemetry: documentação",
+   "url": "https://opentelemetry.io/docs/",
+   "area": "observabilidade",
+   "level": "intermediario",
+   "type": "doc",
+   "language": "en",
+   "cost": "gratis",
+   "verified_at": "2026-12-10"
+  },
+  {
+   "id": "sre-book",
+   "title": "Google: Site Reliability Engineering",
+   "url": "https://sre.google/sre-book/table-of-contents/",
+   "area": "observabilidade",
+   "level": "intermediario",
+   "type": "livro",
+   "language": "en",
+   "cost": "gratis",
+   "verified_at": "2026-12-10"
+  },
+  {
+   "id": "owasp-cheatsheets",
+   "title": "OWASP Cheat Sheet Series",
+   "url": "https://cheatsheetseries.owasp.org/",
+   "area": "seguranca",
+   "level": "intermediario",
+   "type": "doc",
+   "language": "en",
+   "cost": "gratis",
+   "verified_at": "2026-12-10"
+  },
+  {
+   "id": "cncf-platforms",
+   "title": "CNCF: Platforms white paper",
+   "url": "https://tag-app-delivery.cncf.io/whitepapers/platforms/",
+   "area": "plataforma",
+   "level": "intermediario",
+   "type": "especificacao",
+   "language": "en",
+   "cost": "gratis",
+   "verified_at": "2026-12-10"
+  },
+  {
+   "id": "backstage-docs",
+   "title": "Backstage: documentação",
+   "url": "https://backstage.io/docs/overview/what-is-backstage",
+   "area": "plataforma",
+   "level": "intermediario",
+   "type": "doc",
+   "language": "en",
+   "cost": "gratis",
+   "verified_at": "2026-12-10"
+  }
+ ]
+}
