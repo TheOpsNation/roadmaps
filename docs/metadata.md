@@ -15,7 +15,7 @@ Formato pensado para o SaaS ler sem interpretar Markdown: cada coleção tem um 
 Escopo: `id` é único dentro da sua coleção. Id de etapa vale dentro da trilha e o SaaS o referencia como `<trilha>/<etapa>` (assim não colide com ids de competência).
 
 ## Por coleção
-- **Recurso** (`resources/resources.json`): `url`, `language`, `type` (`doc`, `livro`, `especificacao`), `cost` (`gratis`), `verified_at`.
+- **Recurso** (`resources/resources.json`): `url`, `language`, `type` (`doc`, `livro`, `especificacao`), `cost` (`gratis`), `verified_at`. Recurso não tem `status` nem `skills`: dos campos comuns, usa só `id`, `title`, `area` e `level`.
 - **Trilha** (`tracks/<slug>/track.json`): `audience`, `prerequisites`, `steps[]` com `requires`, `resources`, `exercises`, `mastery`, `demand`.
 - **Exercício** (`labs/exercises/<id>/exercise.json`): `minutes`, `requires`, `check`.
 
