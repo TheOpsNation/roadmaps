@@ -1,12 +1,30 @@
 # Platform Engineering (rascunho)
 
-> Ordem só por pré-requisito. **Não é um ranking de demanda**: a priorização por mercado depende do Radar #001.
+[← Roadmaps](../../README.md)
 
-Etapas, recursos e critérios de domínio ficam em [`track.json`](track.json).
+**Para quem:** quem já opera aplicações e quer construir caminhos prontos para outros times.  
+**Antes de começar:** usar o terminal, ler código simples.
 
-Linux e shell → Git → Redes e HTTP → Automação → Containers → CI/CD → IaC → Kubernetes → GitOps → Observabilidade → Segurança → Plataforma como produto
+> A ordem segue só os pré-requisitos. **Não é um ranking de demanda**: a priorização por mercado depende do Radar #001.
 
-Certificação não é exigência.
+## Etapas
+
+| # | Etapa | Exercício |
+| --- | --- | --- |
+| 1 | Linux e shell | [log-triage](https://github.com/TheOpsNation/labs/tree/main/exercises/log-triage) |
+| 2 | Git | [git-revert](https://github.com/TheOpsNation/labs/tree/main/exercises/git-revert) |
+| 3 | Redes e HTTP | [healthcheck](https://github.com/TheOpsNation/labs/tree/main/exercises/healthcheck) |
+| 4 | Automação com scripts | [healthcheck](https://github.com/TheOpsNation/labs/tree/main/exercises/healthcheck) |
+| 5 | Containers | — |
+| 6 | Integração e entrega contínua | — |
+| 7 | Infraestrutura como código | — |
+| 8 | Kubernetes | — |
+| 9 | GitOps | — |
+| 10 | Observabilidade | — |
+| 11 | Segurança da entrega | — |
+| 12 | Plataforma como produto | — |
+
+Recursos e critérios de domínio de cada etapa estão em [track.json](track.json). Certificação não é exigência.
 
 ## Projetos práticos
 Todos rodam localmente e de graça. Nenhum cria recurso pago.
