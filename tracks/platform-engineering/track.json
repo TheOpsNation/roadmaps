@@ -1,0 +1,209 @@
+{
+ "schema_version": 0,
+ "id": "platform-engineering",
+ "title": "Platform Engineering",
+ "status": "rascunho",
+ "level": "intermediario",
+ "audience": "Quem já opera aplicações e quer construir caminhos prontos para outros times.",
+ "prerequisites": [
+  "Usar o terminal",
+  "Ler código simples"
+ ],
+ "steps": [
+  {
+   "id": "linux-shell",
+   "title": "Linux e shell",
+   "area": "linux",
+   "requires": [],
+   "resources": [
+    "bash-manual"
+   ],
+   "exercises": [
+    "log-triage"
+   ],
+   "mastery": "Responde uma pergunta sobre um log só com comandos ou um script curto.",
+   "skills": [],
+   "demand": null
+  },
+  {
+   "id": "git",
+   "title": "Git",
+   "area": "git",
+   "requires": [],
+   "resources": [
+    "pro-git"
+   ],
+   "exercises": [
+    "git-revert"
+   ],
+   "mastery": "Desfaz uma mudança já compartilhada sem reescrever o histórico.",
+   "skills": [],
+   "demand": null
+  },
+  {
+   "id": "redes-http",
+   "title": "Redes e HTTP",
+   "area": "redes",
+   "requires": [
+    "linux-shell"
+   ],
+   "resources": [
+    "mdn-http"
+   ],
+   "exercises": [
+    "healthcheck"
+   ],
+   "mastery": "Distingue falha de conexão, erro de status e resposta lenta.",
+   "skills": [],
+   "demand": null
+  },
+  {
+   "id": "automacao",
+   "title": "Automação com scripts",
+   "area": "programacao",
+   "requires": [
+    "linux-shell",
+    "git"
+   ],
+   "resources": [
+    "python-tutorial"
+   ],
+   "exercises": [
+    "healthcheck"
+   ],
+   "mastery": "Escreve ferramenta com código de saída e mensagem de erro útil.",
+   "skills": [],
+   "demand": null
+  },
+  {
+   "id": "containers",
+   "title": "Containers",
+   "area": "containers",
+   "requires": [
+    "linux-shell",
+    "redes-http"
+   ],
+   "resources": [
+    "docker-get-started"
+   ],
+   "exercises": [],
+   "mastery": "Empacota um serviço e explica o que há em cada camada.",
+   "skills": [],
+   "demand": null
+  },
+  {
+   "id": "ci-cd",
+   "title": "Integração e entrega contínua",
+   "area": "ci-cd",
+   "requires": [
+    "git",
+    "containers"
+   ],
+   "resources": [
+    "github-actions-docs"
+   ],
+   "exercises": [],
+   "mastery": "Monta pipeline que testa e gera artefato uma única vez.",
+   "skills": [],
+   "demand": null
+  },
+  {
+   "id": "iac",
+   "title": "Infraestrutura como código",
+   "area": "iac",
+   "requires": [
+    "git",
+    "redes-http"
+   ],
+   "resources": [
+    "terraform-tutorials",
+    "opentofu-docs"
+   ],
+   "exercises": [],
+   "mastery": "Revisa um plano e prevê o que será recriado.",
+   "skills": [],
+   "demand": null
+  },
+  {
+   "id": "orquestracao",
+   "title": "Kubernetes",
+   "area": "containers",
+   "requires": [
+    "containers"
+   ],
+   "resources": [
+    "kubernetes-basics"
+   ],
+   "exercises": [],
+   "mastery": "Diagnostica um workload que não fica pronto.",
+   "skills": [],
+   "demand": null
+  },
+  {
+   "id": "gitops",
+   "title": "GitOps",
+   "area": "gitops",
+   "requires": [
+    "ci-cd",
+    "orquestracao"
+   ],
+   "resources": [
+    "opengitops",
+    "argocd-docs"
+   ],
+   "exercises": [],
+   "mastery": "Explica os princípios e corrige um desvio entre Git e cluster.",
+   "skills": [],
+   "demand": null
+  },
+  {
+   "id": "observabilidade",
+   "title": "Observabilidade",
+   "area": "observabilidade",
+   "requires": [
+    "orquestracao"
+   ],
+   "resources": [
+    "otel-docs",
+    "sre-book"
+   ],
+   "exercises": [],
+   "mastery": "Define um SLI e um SLO para um serviço e justifica o alerta.",
+   "skills": [],
+   "demand": null
+  },
+  {
+   "id": "seguranca",
+   "title": "Segurança da entrega",
+   "area": "seguranca",
+   "requires": [
+    "ci-cd"
+   ],
+   "resources": [
+    "owasp-cheatsheets"
+   ],
+   "exercises": [],
+   "mastery": "Remove segredo do pipeline e reduz permissões ao mínimo.",
+   "skills": [],
+   "demand": null
+  },
+  {
+   "id": "produto-de-plataforma",
+   "title": "Plataforma como produto",
+   "area": "plataforma",
+   "requires": [
+    "gitops",
+    "observabilidade",
+    "seguranca"
+   ],
+   "resources": [
+    "cncf-platforms",
+    "backstage-docs"
+   ],
+   "exercises": [],
+   "mastery": "Descreve um golden path, quem o usa e como medir a adoção.",
+   "skills": [],
+   "demand": null
+  }
+ ]
+}
